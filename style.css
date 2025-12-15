@@ -1,0 +1,128 @@
+/* ---------- GLOBAL ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #3b1f1f, #6b3e2e);
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  color: #2c1810;
+}
+
+/* ---------- CONTAINER ---------- */
+.recipe-container {
+  max-width: 900px;
+  width: 100%;
+}
+
+/* ---------- CARD ---------- */
+.recipe-card {
+  background: #fdf6ec;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ---------- IMAGE ---------- */
+.recipe-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* ---------- CONTENT ---------- */
+.recipe-content {
+  padding: 30px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+  color: #3b1f1f;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #5a3a2b;
+  margin-bottom: 22px;
+}
+
+/* ---------- META ---------- */
+.meta {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  background: #f3e7d3;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 26px;
+  font-size: 0.85rem;
+  color: #3b1f1f;
+  text-align: center;
+}
+
+.meta div {
+  background: #fffaf3;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ---------- SECTIONS ---------- */
+section h2 {
+  margin-bottom: 12px;
+  font-size: 1.35rem;
+  color: #6b3e2e;
+  border-left: 5px solid #c9a24d;
+  padding-left: 10px;
+}
+
+.ingredients ul,
+.instructions ol {
+  padding-left: 20px;
+  margin-bottom: 22px;
+}
+
+.ingredients li,
+.instructions li {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #4a2a1f;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (min-width: 768px) {
+  .recipe-card {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+  }
+
+  .recipe-img {
+    height: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  .meta {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  body {
+    padding: 15px;
+  }
+}
